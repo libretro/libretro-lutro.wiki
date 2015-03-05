@@ -1,70 +1,98 @@
-:with_toc_data
+lutro.graphics
+==============
+:toc:
+:source-highlighter: highlight
 
-## clear
+Functions
+---------
+
+clear
+~~~~~
     lutro.graphics.clear()
 
-## draw
+draw
+~~~~
     lutro.graphics.draw(image, [x, y, ox, oy])
     lutro.graphics.draw(image, quad)
 
-## drawt
+drawt
+~~~~
     lutro.graphics.drawt(image, dx, dy, tw, th, tid)
 
-## getBackgroundColor
+getBackgroundColor
+~~~~~~~~~~~~~~~~~~
     lutro.graphics.getBackgroundColor()
 
-## getColor
+getColor
+~~~~~~~~
     lutro.graphics.getColor()
 
-## getFont
+getFont
+~~~~~~~
     lutro.graphics.getFont()
 
-## getHeight
+getHeight
+~~~~~~~~~
     lutro.graphics.getHeight()
 
-## getWidth
+getWidth
+~~~~~~~~
     lutro.graphics.getWidth()
 
-## line
+line
+~~~~
     lutro.graphics.line(x1, y1, x2, y2)
 
-## newImage
+newImage
+~~~~~~~~
     lutro.graphics.newImage(path)
 
-## newImageFont
+newImageFont
+~~~~~~~~~~~~
     lutro.graphics.newImageFont(path, characters)
 
-## newQuad
+newQuad
+~~~~~~~
     lutro.graphics.newQuad(x, y, w, h, sw, sh)
 
-## point
+point
+~~~~~
     lutro.graphics.point(x, y)
 
-## print
+print
+~~~~~
     lutro.graphics.print(text, x, y)
 
-## rectangle
+rectangle
+~~~~~~~~~
     lutro.graphics.rectangle(type, x, y, w, h)
 
-## scale
+scale
+~~~~~
     lutro.graphics.scale()
 
-## setBackgroundColor
+setBackgroundColor
+~~~~~~~~~~~~~~~~~~
     lutro.graphics.setBackgroundColor(color)
     lutro.graphics.setBackgroundColor(r, g, b [, a])
 
-## setColor
+setColor
+~~~~~~~~
     lutro.graphics.setColor(color)
     lutro.graphics.setColor(r, g, b [, a])
 
-## setDefaultFilter
+setDefaultFilter
+~~~~~~~~~~~~~~~~
     lutro.graphics.setDefaultFilter()
 
-## setFont
+setFont
+~~~~~~~
     lutro.graphics.setFont(font)
 
-## setLineStyle
+setLineStyle
+~~~~~~~~~~~~
     lutro.graphics.setLineStyle(style)
 
-## setLineWidth
+setLineWidth
+~~~~~~~~~~~~
     lutro.graphics.setLineWidth(width)
