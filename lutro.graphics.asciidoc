@@ -1,7 +1,10 @@
+ifndef::env-github[]
+:
 lutro.graphics
 ==============
 :toc:
 :source-highlighter: highlight
+endif::env-github[]
 
 Functions
 ---------
