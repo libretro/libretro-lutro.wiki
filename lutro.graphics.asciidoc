@@ -62,9 +62,17 @@ point
 ~~~~~
     lutro.graphics.point(x, y)
 
+pop
+~~~~~
+    lutro.graphics.pop()
+
 print
 ~~~~~
     lutro.graphics.print(text, x, y)
+
+push
+~~~~~
+    lutro.graphics.push()
 
 rectangle
 ~~~~~~~~~
