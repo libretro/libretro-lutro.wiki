@@ -1,0 +1,10 @@
+The following is a list of games and applications made in Lutro...
+
+- https://github.com/libretro/lutro-platformer
+- https://github.com/libretro/lutro-game-of-life
+- https://github.com/libretro/lutro-snake
+- https://github.com/libretro/lutro-tetris
+- https://github.com/libretro/lutro-iyfct
+- https://github.com/libretro/lutro-pong
+- https://github.com/rszasz/lutro-launcher
+- https://github.com/RobLoach/love-lutris
